@@ -1,0 +1,154 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="theme-color" content="#E63924">
+    <meta name="description" content="Checkout pesanan PIZZA GACOR.">
+
+    <title>Checkout - PIZZA GACOR</title>
+
+    <link rel="stylesheet" href="css/style.css">
+
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2" defer></script>
+    <script src="js/supabase.js" defer></script>
+    <script src="js/checkout.js" defer></script>
+</head>
+
+<body>
+
+    <main class="auth-container checkout-container">
+
+        <!-- JUDUL -->
+        <h1>PIZZA GACOR 🍕</h1>
+        <h2>Checkout Pesanan</h2>
+
+        <p>Periksa pesanan dan gunakan kode promo kamu!</p>
+
+        <!-- PRODUK -->
+        <section id="checkout-product">
+            <p>Memuat pesanan...</p>
+        </section>
+
+        <hr>
+
+        <!-- KODE PROMO -->
+        <form id="promo-form">
+
+            <h3>KODE PROMO</h3>
+
+            <input
+                type="text"
+                id="promo-code"
+                placeholder="Masukkan GACORHEMAT"
+            >
+
+            <button type="submit">
+                GUNAKAN PROMO
+            </button>
+
+        </form>
+
+        <p id="promo-message"></p>
+
+        <hr>
+
+        <!-- RINCIAN PEMBAYARAN -->
+        <section class="checkout-total">
+
+            <h3>RINCIAN PEMBAYARAN</h3>
+
+            <p>
+                Harga awal:
+                <strong id="original-price">Rp0</strong>
+            </p>
+
+            <p>
+                Diskon:
+                <strong id="discount-price">Rp0</strong>
+            </p>
+
+            <h3>
+                Total bayar:
+                <span id="final-price">Rp0</span>
+            </h3>
+
+        </section>
+
+        <hr>
+
+        <!-- METODE PEMBAYARAN -->
+        <section class="payment-section">
+
+            <h3>METODE PEMBAYARAN</h3>
+
+            <p>
+                Silakan pilih metode pembayaran yang kamu inginkan.
+            </p>
+
+            <div class="payment-option">
+
+                <label>
+                    <input
+                        type="radio"
+                        name="payment-method"
+                        value="Tunai (COD)"
+                        checked
+                    >
+                    <strong>💵 Tunai (COD)</strong>
+                    <small>Bayar saat pesanan diterima.</small>
+                </label>
+
+            </div>
+
+            <div class="payment-option">
+
+                <label>
+                    <input
+                        type="radio"
+                        name="payment-method"
+                        value="QRIS"
+                    >
+                    <strong>📱 QRIS</strong>
+                    <small>Pembayaran menggunakan QRIS.</small>
+                </label>
+
+            </div>
+
+            <div class="payment-option">
+
+                <label>
+                    <input
+                        type="radio"
+                        name="payment-method"
+                        value="Transfer Bank"
+                    >
+                    <strong>🏦 Transfer Bank</strong>
+                    <small>Pembayaran melalui transfer bank.</small>
+                </label>
+
+            </div>
+
+        </section>
+
+        <hr>
+
+        <!-- TOMBOL PESAN -->
+        <button id="order-whatsapp" type="button">
+            LANJUTKAN KE WHATSAPP ↗
+        </button>
+
+        <!-- KEMBALI -->
+        <p>
+            <a href="index.html">
+                ← Kembali ke Menu
+            </a>
+        </p>
+
+    </main>
+
+</body>
+</html>
+

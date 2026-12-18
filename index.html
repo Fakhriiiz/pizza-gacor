@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#E63924">
+  <meta name="description" content="PIZZA GACOR — pizza yang berani tampil beda. Fresh, bold, dan penuh rasa.">
+  <title>PIZZA GACOR — Pizza That Hits Different!</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Space+Grotesk:wght@400;500;600;700&family=Space+Mono:wght@700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+<!-- Library Supabase -->
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2" defer></script>
+
+<!-- Koneksi database -->
+<script src="js/supabase.js" defer></script>
+
+<!-- File JavaScript website -->
+<script src="js/menu.js" defer></script>
+<script src="js/main.js" defer></script>
+</head>
+<body>
+  <div class="announcement" aria-label="Pengumuman">
+    <div class="announcement__track">
+      <span>FRESH OUT THE OVEN <b>✳</b> BIG FLAVOR ENERGY <b>✳</b> NO BORING BITES <b>✳</b> FRESH OUT THE OVEN <b>✳</b> BIG FLAVOR ENERGY <b>✳</b> NO BORING BITES <b>✳</b></span>
+      <span aria-hidden="true">FRESH OUT THE OVEN <b>✳</b> BIG FLAVOR ENERGY <b>✳</b> NO BORING BITES <b>✳</b> FRESH OUT THE OVEN <b>✳</b> BIG FLAVOR ENERGY <b>✳</b> NO BORING BITES <b>✳</b></span>
+    </div>
+  </div>
+
+  <header class="site-header">
+    <nav class="nav container" aria-label="Navigasi utama">
+      <a class="brand" href="#home" aria-label="Pizza Gacor, ke beranda">
+        <span class="brand__mark">P<span>G</span>!</span>
+        <span class="brand__name">PIZZA<br>GACOR<span class="brand__dot">.</span></span>
+      </a>
+
+      <button class="nav__toggle" type="button" aria-label="Buka menu" aria-expanded="false" aria-controls="nav-menu">
+        <span></span><span></span>
+      </button>
+
+      <div class="nav__menu" id="nav-menu">
+        <a href="#home">HOME</a>
+        <a href="#menu">OUR MENU</a>
+        <a href="#about">ABOUT</a>
+        <a href="#contact">CONTACT</a>
+        <a class="button button--small nav__cta" href="#menu">ORDER NOW <span>↗</span></a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero section-pad" id="home">
+      <div class="hero__grid container">
+        <div class="hero__copy reveal">
+          <p class="eyebrow"><span class="eyebrow__line"></span> PIZZA FOR THE BOLD</p>
+          <h1>PIZZA THAT<br>HITS <span class="headline-mark">DIFFERENT<span>!</span></span></h1>
+          <p class="hero__desc">Gigitan pertama langsung bikin jatuh cinta. Adonan fresh, topping berani, dan rasa yang nggak main aman.</p>
+          <div class="hero__actions">
+            <a class="button" href="#menu">EXPLORE MENU <span>↘</span></a>
+            <a class="text-link" href="#about">KENALAN SAMA KAMI <span>→</span></a>
+          </div>
+          <div class="hero__meta"><span>★ MADE WITH ATTITUDE</span><span>EST. 2024 — INDONESIA</span></div>
+        </div>
+
+        <div class="hero__visual reveal">
+          <div class="hero__sunburst" aria-hidden="true">✳</div>
+          <div class="hero__image-frame">
+            <img src="https://images.unsplash.com/photo-1579751626657-72bc17010498?auto=format&fit=crop&w=1100&q=90" alt="Pizza dengan topping melimpah" class="hero__pizza">
+          </div>
+          <div class="sticker sticker--fresh"><span>100%</span><br>FRESH<br>DAILY</div>
+          <div class="sticker sticker--hot">HOT<br>& READY!</div>
+          <span class="hero__scribble" aria-hidden="true">↗</span>
+          <p class="hero__visual-caption">GOOD FOOD.<br>LOUD MOOD.</p>
+        </div>
+      </div>
+      <div class="hero__bottom container"><span>SCROLL TO GET A SLICE</span><span class="hero__scroll">↓</span><span>01 / 04</span></div>
+    </section>
+
+    <section class="menu-section section-pad" id="menu">
+      <div class="container">
+        <div class="section-heading reveal">
+          <div>
+            <p class="eyebrow"><span class="eyebrow__line"></span> THE LINE-UP</p>
+            <h2>OUR LEGENDARY<br><span>PIZZA</span></h2>
+          </div>
+          <p class="section-heading__note">Enam alasan buat skip diet hari ini. Pilih jagoanmu, lalu langsung sikat!</p>
+        </div>
+        <div class="menu-grid" id="menu-grid" aria-live="polite">
+          <!-- Kartu menu dibuat otomatis dari array di js/menu.js -->
+        </div>
+        <p class="menu-footnote"><span>✳</span> SEMUA PIZZA DIBUAT FRESH SAAT KAMU ORDER.</p>
+      </div>
+    </section>
+
+    <section class="promo" id="promo">
+      <div class="promo__marquee" aria-hidden="true"><div>MORE PIZZA. MORE HAPPINESS. ✳ MORE PIZZA. MORE HAPPINESS. ✳&nbsp;</div></div>
+      <div class="promo__inner container">
+        <div class="promo__copy reveal">
+          <p class="eyebrow eyebrow--light">THE BIG DEAL</p>
+          <h2>MORE PIZZA.<br>MORE <span>HAPPINESS.</span></h2>
+          <p class="promo__discount">UP TO <strong>[XX%]</strong> OFF</p>
+          <p class="promo__desc">Ada alasan lebih buat kumpul dan makan enak. Masukkan kode promo <b>GACORHEMAT</b> saat pemesanan.</p>
+          <a class="button button--yellow" href="#contact">CLAIM YOUR DEAL <span>↗</span></a>
+        </div>
+        <div class="promo__art reveal">
+          <div class="promo__circle">GOOD<br>VIBES<br>ONLY</div>
+          <img src="https://images.unsplash.com/photo-1513104890138-7c749659a591?auto=format&fit=crop&w=900&q=90" alt="Pizza spesial untuk promo">
+          <span class="promo__spark promo__spark--one">✳</span><span class="promo__spark promo__spark--two">✦</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="about-section section-pad" id="about">
+      <div class="container about-grid">
+        <div class="about-visual reveal">
+          <div class="about-photo"><img src="https://images.unsplash.com/photo-1571407970349-bc81e7e96d47?auto=format&fit=crop&w=1000&q=90" alt="Pizza baru keluar dari oven"></div>
+          <div class="about-stamp">REAL<br>FOOD<br>REAL<br>MOOD ✳</div>
+          <span class="about-index">PG / 001</span>
+        </div>
+        <div class="about-copy reveal">
+          <p class="eyebrow"><span class="eyebrow__line"></span> WHO WE ARE</p>
+          <h2>NOT JUST PIZZA.<br>IT'S AN <span>ATTITUDE.</span></h2>
+          <p>Kami percaya pizza yang hebat dimulai dari bahan yang baik dan keberanian untuk tampil beda. Dari adonan yang disiapkan dengan serius sampai topping yang generous, setiap slice dibuat untuk menghadirkan pengalaman yang susah dilupakan.</p>
+          <p>Tanpa drama. Tanpa kompromi soal rasa. Cuma pizza enak yang bikin momen sederhana jadi luar biasa.</p>
+          <a class="text-link text-link--dark" href="#contact">LEBIH DEKAT DENGAN KAMI <span>→</span></a>
+          <div class="about-values"><span>01 / FRESH INGREDIENTS</span><span>02 / BIG FLAVORS</span><span>03 / GOOD TIMES</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="closing-banner">
+      <div class="container closing-banner__inner"><p>CRAVING SOMETHING LOUD?</p><a href="#menu">GRAB A SLICE <span>↗</span></a></div>
+    </section>
+  </main>
+
+  <footer class="footer" id="contact">
+    <div class="container">
+      <div class="footer__top">
+        <div class="footer__brand">
+          <a class="brand brand--footer" href="#home"><span class="brand__mark">P<span>G</span>!</span><span class="brand__name">PIZZA<br>GACOR<span class="brand__dot">.</span></span></a>
+          <p>Pizza enak. Energi nggak habis-habis.<br>See you at the next slice!</p>
+        </div>
+        <div class="footer__column"><h3>FIND US</h3><p>Jl. Andong 31</p><p>WhatsApp: <a href="https://wa.me/62895324852834" target="_blank" rel="noopener">0895324852834</a></p></div>
+        <div class="footer__column"><h3>LET'S CONNECT</h3><p><a href="https://www.instagram.com/takesendof?cnvx=ZTFvNzVpMGNmNHVr" target="_blank" rel="noopener">Instagram ↗</a></p><p>Setiap hari, 09.00–21.00</p></div>
+        <a class="back-top" href="#home" aria-label="Kembali ke atas">↑</a>
+      </div>
+      <div class="footer__bottom"><span>© <span id="year"></span> PIZZA GACOR. ALL RIGHTS RESERVED.</span><span>BUILT FOR THE LOVE OF PIZZA <b>✳</b></span></div>
+    </div>
+  </footer>
+</body>
+</html>

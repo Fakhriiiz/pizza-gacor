@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Daftar Akun - PIZZA GACOR</title>
+
+    <link rel="stylesheet" href="css/style.css">
+
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2" defer></script>
+    <script src="js/supabase.js" defer></script>
+    <script src="js/auth.js" defer></script>
+</head>
+<body>
+
+    <main class="auth-container">
+        <h1>PIZZA GACOR 🍕</h1>
+        <h2>Buat Akun Baru!</h2>
+        <p>Daftar terlebih dahulu untuk menikmati pizza favoritmu.</p>
+
+        <form id="register-form">
+            <h3>DAFTAR PELANGGAN</h3>
+
+            <input
+                type="email"
+                id="register-email"
+                placeholder="Email"
+                required
+            >
+
+            <input
+                type="password"
+                id="register-password"
+                placeholder="Password (minimal 6 karakter)"
+                minlength="6"
+                required
+            >
+
+            <button type="submit">DAFTAR SEKARANG</button>
+        </form>
+
+        <p id="auth-message"></p>
+
+        <p>Sudah punya akun?</p>
+        <a href="auth.html">LOGIN SEKARANG</a>
+
+        <a href="index.html">Kembali ke Beranda</a>
+    </main>
+
+</body>
+</html>
